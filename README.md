@@ -297,4 +297,4 @@ npm run lint
 
 ## 라이선스
 
-MIT
+Unlicense

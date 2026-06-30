@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "description": "First-party TypeScript Ad Fraud Guard SDK for conservative short ad-visit review workflows.",
   "type": "module",
-  "license": "MIT",
+  "license": "Unlicense",
   "author": "studyreadbook4ever",
   "sideEffects": false,
   "files": [
