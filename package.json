@@ -1,0 +1,59 @@
+{
+  "name": "aibtunsae",
+  "version": "0.1.0",
+  "description": "First-party TypeScript Ad Fraud Guard SDK for conservative short ad-visit review workflows.",
+  "type": "module",
+  "license": "MIT",
+  "author": "studyreadbook4ever",
+  "sideEffects": false,
+  "files": [
+    "dist",
+    "README.md",
+    "AGENT_GUIDE.md",
+    "LICENSE",
+    "examples"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./server": {
+      "types": "./dist/server/index.d.ts",
+      "import": "./dist/server/index.js"
+    },
+    "./client": {
+      "types": "./dist/client/index.d.ts",
+      "import": "./dist/client/index.js"
+    },
+    "./storage/memory": {
+      "types": "./dist/storage/memory.d.ts",
+      "import": "./dist/storage/memory.js"
+    }
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "lint": "tsc --noEmit"
+  },
+  "keywords": [
+    "ad-fraud",
+    "first-party",
+    "typescript",
+    "serverless",
+    "sdk",
+    "privacy"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.10",
+    "tsup": "^8.4.0",
+    "typescript": "^5.8.3",
+    "vitest": "^3.2.4"
+  }
+}
